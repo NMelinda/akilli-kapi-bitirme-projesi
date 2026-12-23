@@ -12,6 +12,20 @@ IoT tabanlı akıllı kapı sistemi için Flutter ve Firebase ile geliştirilen 
 - **Deprem acil durum modu:** Deprem sinyali tetiklendiğinde kapıyı otomatik açık konuma alma
 - **Kullanıcı hesabı ve tema:** E-posta/şifre ile kayıt ve giriş, profil düzenleme, açık/koyu/sistem tema desteği
 
+## Klasör yapısı
+
+| Yol | İçerik |
+|---|---|
+| `lib/main.dart`, `lib/tema.dart` | Uygulama giriş noktası ve tema yönetimi |
+| `lib/screens/splash_ekrani.dart` | Oturum ve aile yönlendirmesi |
+| `lib/screens/giris_ekrani.dart` | E-posta/şifre ile giriş ve rol seçerek kayıt |
+| `lib/screens/aile_secim_ekrani.dart` | Aile ağı oluşturma veya 6 haneli kodla katılma |
+| `lib/screens/ana_ekran.dart` | Aileye özel kapı kontrolü, deprem modu ve geçmiş |
+| `lib/screens/profil_sayfasi.dart` | Profil düzenleme |
+| `lib/screens/sistem_ayarlari_sayfasi.dart` | Tema seçimi ve deprem simülasyonu |
+| `lib/screens/aile_ayarlari_sayfasi.dart` | Üye listesi, rol güncelleme ve üye çıkarma |
+| `lib/screens/hakkimizda_sayfasi.dart` | Uygulama bilgisi ve geri bildirim |
+
 ## Kurulum
 
 Gereksinimler: Flutter SDK (Dart ^3.11.4), Android Studio veya Xcode ve bir Firebase projesi.
