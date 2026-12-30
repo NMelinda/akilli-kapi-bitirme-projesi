@@ -36,6 +36,7 @@ IoT tabanlı akıllı kapı sistemi için Flutter ve Firebase ile geliştirilen 
 <tr>
 <td align="center" valign="top"><img src="ekran-goruntuleri/13-aile-ayarlari.png" width="200" alt="Aile ayarları"><br>Aile ayarları</td>
 <td align="center" valign="top"><img src="ekran-goruntuleri/14-hakkimizda.png" width="200" alt="Hakkımızda"><br>Hakkımızda</td>
+<td align="center" valign="top"><img src="ekran-goruntuleri/15-davet-kodu.png" width="200" alt="Davet kodu"><br>Davet kodu</td>
 </tr>
 </table>
 
